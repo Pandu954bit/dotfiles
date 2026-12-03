@@ -25,6 +25,7 @@ alias update="sudo pacman -Syu --needed && paru -Sua"
 alias clean-cache="paru -Sc --noconfirm && sudo paccache -r"
 
 # --- Media & Entertainment ---
+alias spotify="spotify-launcher"
 alias mpv="mpv --hwdec=vaapi --vo=gpu --gpu-context=wayland"
 alias play="mpv --hwdec=vaapi"
 alias anime="ani-cli"

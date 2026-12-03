@@ -30,7 +30,7 @@ hl.bind(mainMod .. " + ALT + Print", hl.dsp.exec_cmd("grim -g \"$(hyprctl active
 hl.bind(mainMod .. " + Return", hl.dsp.exec_cmd("kitty"))
 hl.bind(mainMod .. " + D", hl.dsp.exec_cmd("rofi -show drun"))
 hl.bind(mainMod .. " + Tab", hl.dsp.exec_cmd("rofi -show window"))
-hl.bind(mainMod .. " + M", hl.dsp.exec_cmd("spotify"))
+hl.bind(mainMod .. " + M", hl.dsp.exec_cmd("spotify-launcher"))
 
 -- ==========================================
 -- 3. ULTRAFOCUS APPS (Bebas Bentrok)
