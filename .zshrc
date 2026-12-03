@@ -23,6 +23,7 @@ export PATH="$HOME/.local/bin:$PATH"
 # --- Sistem & Package Management ---
 alias update="sudo pacman -Syu --needed && paru -Sua"
 alias clean-cache="paru -Sc --noconfirm && sudo paccache -r"
+alias save-dots='dotfiles add -u && dotfiles commit -m "Auto-update dotfiles" && dotfiles push origin main'
 
 # --- Media & Entertainment ---
 alias spotify="spotify-launcher"

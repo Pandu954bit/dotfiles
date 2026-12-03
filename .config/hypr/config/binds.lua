@@ -30,7 +30,6 @@ hl.bind(mainMod .. " + ALT + Print", hl.dsp.exec_cmd("grim -g \"$(hyprctl active
 hl.bind(mainMod .. " + Return", hl.dsp.exec_cmd("kitty"))
 hl.bind(mainMod .. " + D", hl.dsp.exec_cmd("rofi -show drun"))
 hl.bind(mainMod .. " + Tab", hl.dsp.exec_cmd("rofi -show window"))
-hl.bind(mainMod .. " + M", hl.dsp.exec_cmd("spotify-launcher"))
 
 -- ==========================================
 -- 3. ULTRAFOCUS APPS (Bebas Bentrok)
@@ -42,6 +41,7 @@ hl.bind(mainMod .. " + SHIFT + A", hl.dsp.exec_cmd("kitty -e ani-cli"))
 hl.bind(mainMod .. " + SHIFT + C", hl.dsp.exec_cmd("kitty -e cinebox"))
 hl.bind(mainMod .. " + SHIFT + S", hl.dsp.exec_cmd("steam -bigpicture"))
 hl.bind(mainMod .. " + SHIFT + F", hl.dsp.exec_cmd("nautilus --new-window"))
+hl.bind(mainMod .. " + SHIFT + M", hl.dsp.exec_cmd("spotify-launcher"))
 
 -- ==========================================
 -- 4. MANAJEMEN JENDELA (Window Management)
